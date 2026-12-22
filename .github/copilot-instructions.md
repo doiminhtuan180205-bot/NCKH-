@@ -1,7 +1,7 @@
 # Dự án: Đối soát tài chính học đường bằng blockchain (Polygon)
 
 ## Kiến trúc
-- /contracts: Solidity + Hardhat + TypeScript + OpenZeppelin. Mạng: Polygon Amoy (chainId 80002).
+- /blockchain: Solidity + Hardhat + TypeScript + OpenZeppelin. Mạng: Polygon Amoy (chainId 80002).
 - /backend: Node.js + NestJS + PostgreSQL. Có dịch vụ Oracle và Mock Bank.
 - /mobile: Expo SDK 58 + TypeScript + Expo Router + viem (chỉ đọc).
 
